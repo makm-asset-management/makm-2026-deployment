@@ -1,5 +1,8 @@
 # Smokeless Kitchen screening calculator
 
+The [mountain-water oscillator](MOUNTAIN_OSCILLATOR.md) is a separate
+conceptual torque and hydraulic screening tool with an illustrative geometry model.
+
 This command-line calculator makes assumption-driven estimates for cooking
 heat demand, induction electricity, battery autonomy, and PV energy. It is
 for screening only: it is not an equipment design, installation guide, or
