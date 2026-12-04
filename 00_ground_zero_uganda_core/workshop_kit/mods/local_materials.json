@@ -1,0 +1,37 @@
+{
+  "purpose": "Editable reference for non-load-bearing paper workshop models only.",
+  "length_unit": "mm",
+  "measurement_guidance": "Enter locally measured dimensions in millimetres; null means not measured. Record the measurement method and check clearance where fit matters.",
+  "suitability_warning": "Dimensional fit does not establish strength or suitability. Have a locally competent person review any proposed load-bearing use. These examples are not structural recommendations or a cut list.",
+  "materials": [
+    {
+      "role": "Drawing sheet",
+      "alternatives": ["plain paper", "clean reused paper"],
+      "measurements_mm": {
+        "width": null,
+        "height": null,
+        "thickness": null
+      },
+      "selection_notes": "Choose a clean surface that can be marked clearly. Keep private printing out of reused paper."
+    },
+    {
+      "role": "Flat collage backing",
+      "alternatives": ["clean thin cardboard", "several sheets of paper"],
+      "measurements_mm": {
+        "width": null,
+        "height": null,
+        "thickness": null
+      },
+      "selection_notes": "Use pre-cut pieces with smooth edges. Thickness and stiffness vary; compare locally."
+    },
+    {
+      "role": "Temporary paper join",
+      "alternatives": ["removable tape", "a folded paper tab"],
+      "measurements_mm": {
+        "width": null,
+        "length": null
+      },
+      "selection_notes": "Try a small join on scrap first; adhesion or folding behavior varies with the material."
+    }
+  ]
+}
