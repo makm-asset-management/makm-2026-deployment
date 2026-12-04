@@ -18,4 +18,8 @@ The materials describe concepts and illustrative calculations, not validated
 performance or installation-ready designs. Each module should be evaluated
 independently before any practical use.
 
+The Smokeless Kitchen screening calculator is part of
+[Ground Zero Uganda core](00_ground_zero_uganda_core).
+
 For the Kavera screening calculator, see its [quick start](05_kavera_pyrolysis_screening/README.md#run).
+For the Smokeless Kitchen screening calculator, see its [quick start](00_ground_zero_uganda_core/README.md#run).
