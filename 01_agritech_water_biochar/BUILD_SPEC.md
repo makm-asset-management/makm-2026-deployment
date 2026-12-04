@@ -23,6 +23,8 @@ These are source specifications, not verified procurement or performance require
 
 Run `python sizing_calculator.py` for the supplied illustrative arithmetic. It uses a default water-use factor of 4 m3 per tonne of cherry, a nominal Moringa dose, simplified filter-bed sizing, husk-to-biochar yields, a CO2 factor, and an estimated lifter-unit capacity. The outputs are not process design values.
 
+The [gravity-driven bellows aerator and water cascade](BELLOWS_AERATOR.md) is a separate, unvalidated concept with a calculator for idealized pressure, water-mass threshold, and estimated oxygen transfer.
+
 ## Water safety
 
 This concept does **not** establish that treated water is potable, safe for reuse, or compliant with any applicable standard. Do not use water from this concept for drinking or exposure-sensitive purposes without a validated treatment train, independent laboratory testing for the intended use, and qualified regulatory/engineering review. Moringa flocculation and a biochar/gravel/sand bed alone must not be assumed to provide disinfection or remove all chemical and biological hazards.
